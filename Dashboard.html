@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+        />
+        <link rel="stylesheet" href="./Dashboard.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Righteous&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+            integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+        <title>Flora.</title>
+    </head>
+    <body>
+        <div class="main-container">
+            <div class="navbar-container">
+                <div class="logo-container">
+                    <img
+                        class="logo-image"
+                        alt="logo"
+                        src="./images/Logo Image.png"
+                    />
+                    <p class="logo-name">Flora.</p>
+                </div>
+                <!-- logo-container -->
+
+                <div class="navbar-links">
+                    <ul>
+                        <li><a href="Home.html">Home</a></li>
+                        <li><a href="Flowers.html">Flowers</a></li>
+                        <li><a href="About.html">About Us</a></li>
+                        <li><a href="Contact.html">Contact</a></li>
+                        <li><a href="Dashboard.html">Dashboard</a></li>
+                    </ul>
+                </div>
+                <!-- navbar-container -->
+            </div>
+            <!-- navbar-container -->
+
+            <div class="sidebar-content-container">
+                <div class="sidebar-container">
+                    <div class="sidebar-item">
+                        <div>
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <p>Dashboard</p>
+                    </div>
+                    <!-- sidebar-item -->
+
+                    <div class="sidebar-item">
+                        <div>
+                            <i class="fa-solid fa-list-check"></i>
+                        </div>
+                        <p>Task</p>
+                    </div>
+                    <!-- sidebar-item -->
+
+                    <div class="sidebar-item">
+                        <div>
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <p>Employee</p>
+                    </div>
+                    <!-- sidebar-item -->
+
+                    <div
+                        class="sidebar-item"
+                        style="
+                            background-color: #ff597b;
+                            border-top-right-radius: 5px;
+                            border-bottom-right-radius: 5px;
+                        "
+                    >
+                        <div>
+                            <i
+                                style="color: #ffffff"
+                                class="fa-solid fa-envelope"
+                            ></i>
+                        </div>
+                        <p style="color: #ffffff">Messages</p>
+                        <i class="fa-solid fa-angle-right" id="arrow"></i>
+                    </div>
+                    <!-- sidebar-item -->
+
+                    <div class="sidebar-item">
+                        <div>
+                            <i class="fa-solid fa-square-person-confined"></i>
+                        </div>
+                        <p>Activities</p>
+                    </div>
+                    <!-- sidebar-item -->
+
+                    <div class="sidebar-item">
+                        <div>
+                            <i class="fa-solid fa-calendar-days"></i>
+                        </div>
+                        <p>Calendar</p>
+                    </div>
+                    <!-- sidebar-item -->
+
+                    <div class="sidebar-item">
+                        <div>
+                            <i class="fa-solid fa-face-smile"></i>
+                        </div>
+                        <p>Post</p>
+                    </div>
+                    <!-- sidebar-item -->
+
+                    <div class="sidebar-item">
+                        <div>
+                            <i class="fa-solid fa-signs-post"></i>
+                        </div>
+                        <p>Post</p>
+                    </div>
+                    <!-- sidebar-item -->
+
+                    <div class="sidebar-item">
+                        <div>
+                            <i class="fa-solid fa-fan"></i>
+                        </div>
+                        <p>Flowers</p>
+                    </div>
+                    <!-- sidebar-item -->
+
+                    <div class="sidebar-item">
+                        <div>
+                            <i class="fa-solid fa-receipt"></i>
+                        </div>
+                        <p>Reports</p>
+                    </div>
+                    <!-- sidebar-item -->
+
+                    <div class="sidebar-item">
+                        <div>
+                            <i class="fa-solid fa-user-doctor"></i>
+                        </div>
+                        <p>Jobs</p>
+                    </div>
+                    <!-- sidebar-item -->
+
+                    <div class="sidebar-item">
+                        <div>
+                            <i class="fa-solid fa-file-invoice"></i>
+                        </div>
+                        <p>Documents</p>
+                    </div>
+                    <!-- sidebar-item -->
+                </div>
+                <!-- sidebar-container -->
+
+                <div class="content-container">
+                    <p class="content-title">Messages</p>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Mobile</th>
+                                <th>Email</th>
+                                <th>Message</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div
+                                        style="
+                                            display: flex;
+                                            align-items: center;
+                                            gap: 11px;
+                                            justify-content: center;
+                                        "
+                                    >
+                                        <img
+                                            class="profile-img"
+                                            src="./images/Profile.png"
+                                        />
+                                        Emma Watson
+                                    </div>
+                                </td>
+                                <td style="text-align: center;">+941 020 1408</td>
+                                <td style="text-align: center;">emma.watson@gmail.com</td>
+                                <td style="text-align: center;">Lorem ipsum dolor</td>
+                                <td>
+                                    <div
+                                        style="
+                                            display: flex;
+                                            gap: 11px;
+                                            align-items: center;
+                                            justify-content: center;
+                                        "
+                                    >
+                                        <i
+                                            style="
+                                                font-size: 16px;
+                                                color: #4117ec;
+                                                cursor: pointer;
+                                            "
+                                            class="fa-solid fa-pen-to-square"
+                                        ></i>
+                                        <i
+                                            style="
+                                                font-size: 16px;
+                                                color: #d83b45;
+                                                cursor: pointer;
+                                            "
+                                            class="fa-solid fa-trash"
+                                        ></i>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div
+                                        style="
+                                            display: flex;
+                                            align-items: center;
+                                            gap: 11px;
+                                            justify-content: center;
+                                        "
+                                    >
+                                        <img
+                                            class="profile-img"
+                                            src="./images/Profile.png"
+                                        />
+                                        Emma Watson
+                                    </div>
+                                </td>
+                                <td style="text-align: center;">+941 020 1408</td>
+                                <td style="text-align: center;">emma.watson@gmail.com</td>
+                                <td style="text-align: center;">Lorem ipsum dolor</td>
+                                <td>
+                                    <div
+                                        style="
+                                            display: flex;
+                                            gap: 11px;
+                                            align-items: center;
+                                            justify-content: center;
+                                        "
+                                    >
+                                        <i
+                                            style="
+                                                font-size: 16px;
+                                                color: #4117ec;
+                                                cursor: pointer;
+                                            "
+                                            class="fa-solid fa-pen-to-square"
+                                        ></i>
+                                        <i
+                                            style="
+                                                font-size: 16px;
+                                                color: #d83b45;
+                                                cursor: pointer;
+                                            "
+                                            class="fa-solid fa-trash"
+                                        ></i>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div
+                                        style="
+                                            display: flex;
+                                            align-items: center;
+                                            gap: 11px;
+                                            justify-content: center;
+                                        "
+                                    >
+                                        <img
+                                            class="profile-img"
+                                            src="./images/Profile.png"
+                                        />
+                                        Emma Watson
+                                    </div>
+                                </td>
+                                <td style="text-align: center;">+941 020 1408</td>
+                                <td style="text-align: center;">emma.watson@gmail.com</td>
+                                <td style="text-align: center;">Lorem ipsum dolor</td>
+                                <td>
+                                    <div
+                                        style="
+                                            display: flex;
+                                            gap: 11px;
+                                            align-items: center;
+                                            justify-content: center;
+                                        "
+                                    >
+                                        <i
+                                            style="
+                                                font-size: 16px;
+                                                color: #4117ec;
+                                                cursor: pointer;
+                                            "
+                                            class="fa-solid fa-pen-to-square"
+                                        ></i>
+                                        <i
+                                            style="
+                                                font-size: 16px;
+                                                color: #d83b45;
+                                                cursor: pointer;
+                                            "
+                                            class="fa-solid fa-trash"
+                                        ></i>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div
+                                        style="
+                                            display: flex;
+                                            align-items: center;
+                                            gap: 11px;
+                                            justify-content: center;
+                                        "
+                                    >
+                                        <img
+                                            class="profile-img"
+                                            src="./images/Profile.png"
+                                        />
+                                        Emma Watson
+                                    </div>
+                                </td>
+                                <td style="text-align: center;">+941 020 1408</td>
+                                <td style="text-align: center;">emma.watson@gmail.com</td>
+                                <td style="text-align: center;">Lorem ipsum dolor</td>
+                                <td>
+                                    <div
+                                        style="
+                                            display: flex;
+                                            gap: 11px;
+                                            align-items: center;
+                                            justify-content: center;
+                                        "
+                                    >
+                                        <i
+                                            style="
+                                                font-size: 16px;
+                                                color: #4117ec;
+                                                cursor: pointer;
+                                            "
+                                            class="fa-solid fa-pen-to-square"
+                                        ></i>
+                                        <i
+                                            style="
+                                                font-size: 16px;
+                                                color: #d83b45;
+                                                cursor: pointer;
+                                            "
+                                            class="fa-solid fa-trash"
+                                        ></i>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div
+                                        style="
+                                            display: flex;
+                                            align-items: center;
+                                            gap: 11px;
+                                            justify-content: center;
+                                        "
+                                    >
+                                        <img
+                                            class="profile-img"
+                                            src="./images/Profile.png"
+                                        />
+                                        Emma Watson
+                                    </div>
+                                </td>
+                                <td style="text-align: center;">+941 020 1408</td>
+                                <td style="text-align: center;">emma.watson@gmail.com</td>
+                                <td style="text-align: center;">Lorem ipsum dolor</td>
+                                <td>
+                                    <div
+                                        style="
+                                            display: flex;
+                                            gap: 11px;
+                                            align-items: center;
+                                            justify-content: center;
+                                        "
+                                    >
+                                        <i
+                                            style="
+                                                font-size: 16px;
+                                                color: #4117ec;
+                                                cursor: pointer;
+                                            "
+                                            class="fa-solid fa-pen-to-square"
+                                        ></i>
+                                        <i
+                                            style="
+                                                font-size: 16px;
+                                                color: #d83b45;
+                                                cursor: pointer;
+                                            "
+                                            class="fa-solid fa-trash"
+                                        ></i>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div
+                                        style="
+                                            display: flex;
+                                            align-items: center;
+                                            gap: 11px;
+                                            justify-content: center;
+                                        "
+                                    >
+                                        <img
+                                            class="profile-img"
+                                            src="./images/Profile.png"
+                                        />
+                                        Emma Watson
+                                    </div>
+                                </td>
+                                <td style="text-align: center;">+941 020 1408</td>
+                                <td style="text-align: center;">emma.watson@gmail.com</td>
+                                <td style="text-align: center;">Lorem ipsum dolor</td>
+                                <td>
+                                    <div
+                                        style="
+                                            display: flex;
+                                            gap: 11px;
+                                            align-items: center;
+                                            justify-content: center;
+                                        "
+                                    >
+                                        <i
+                                            style="
+                                                font-size: 16px;
+                                                color: #4117ec;
+                                                cursor: pointer;
+                                            "
+                                            class="fa-solid fa-pen-to-square"
+                                        ></i>
+                                        <i
+                                            style="
+                                                font-size: 16px;
+                                                color: #d83b45;
+                                                cursor: pointer;
+                                            "
+                                            class="fa-solid fa-trash"
+                                        ></i>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <button class="delete-btn">Delete All</button>
+                </div>
+                <!-- content-container -->
+            </div>
+            <!-- sidebar-content-container -->
+        </div>
+        <!-- main-container -->
+    </body>
+</html>

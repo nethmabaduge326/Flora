@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+        />
+        <link rel="stylesheet" href="./Contact.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Righteous&display=swap"
+            rel="stylesheet"
+        />
+        <title>Flora.</title>
+
+        <script>
+            function sendMsg(){
+                alert("You Inquiry was sent!")
+            }
+        </script>
+    </head>
+    <body>
+        <div class="main-container">
+            <div class="navbar-container">
+                <div class="logo-container">
+                    <img
+                        class="logo-image"
+                        alt="Logo Image"
+                        src="./images/Logo Image.png"
+                    />
+                    <p class="logo-text">Flora.</p>
+                </div>
+                <!-- logo-container -->
+
+                <div class="nav-links-container">
+                    <ul>
+                        <li><a href="Home.html">Home</a></li>
+                        <li><a href="Flowers.html">Flowers</a></li>
+                        <li><a href="About.html">About Us</a></li>
+                        <li><a href="Contact.html">Contact</a></li>
+                        <li><a href="Dashboard.html">Dashboard</a></li>
+                        <li><i class="ri-menu-line"></i></li>
+                    </ul>
+                </div>
+                <!-- nav-links-container -->
+            </div>
+            <!-- navbar-container -->
+
+            <div class="contact-container">
+                <div class="contact-text-container">
+                    <p class="contact-title">Contact Us</p>
+                    <p class="contact-paragraph">
+                        Rorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Etiam eu turpis molestie, dictum est a,
+                    </p>
+                    <img
+                        class="caller-img"
+                        alt="Contact Image"
+                        src="./images/Caller.png"
+                    />
+                </div>
+                <!-- contact-text-container -->
+
+                <div class="contact-form-container">
+                    <p class="topic-form">Send your Inquiry....</p>
+                    <form>
+                        <div class="name-mobile-container">
+                            <div class="name-input-container">
+                                <input
+                                    type="text"
+                                    name="name"
+                                    id="name"
+                                    placeholder="Name"
+                                />
+                            </div>
+                            <!-- name-input-container -->
+
+                            <div class="mobile-input-container">
+                                <input
+                                    type="tel"
+                                    name="mobile"
+                                    id="mobile"
+                                    placeholder="Mobile Number"
+                                />
+                            </div>
+                            <!-- mobile-input-container -->
+                        </div>
+
+                        <div class="email-input-container">
+                            <input
+                                type="email"
+                                name="email"
+                                id="email"
+                                placeholder="Email Address"
+                            />
+                        </div>
+                        <!-- email-input-container -->
+
+                        <div class="msg-input-container">
+                            <textarea
+                                rows="4"
+                                cols="50"
+                                placeholder="Message..."
+                            ></textarea>
+                        </div>
+                        <!-- msg-input-container -->
+
+                        <div class="send-btn-container">
+                            <button class="send-btn" onclick="sendMsg()">Send</button>
+                        </div>
+                        <!-- send-btn-container -->
+                    </form>
+                </div>
+                <!-- contact-form-container -->
+            </div>
+            <!-- contact-container -->
+        </div>
+        <!-- main-container -->
+    </body>
+</html>

@@ -1,0 +1,248 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.home-container {
+    height: 100%;
+    width: 100%;
+}
+
+.navbar-container {
+    height: 70px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12vw 0 4vw;
+}
+
+.logo-container {
+    display: flex;
+    gap: 1vw;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logo-image {
+    height: 2.928vw;
+    width: 2.928vw;
+}
+
+.logo-text {
+    font-family: "Poppins";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 72px;
+    color: #ff597b;
+}
+
+.nav-links-container ul {
+    display: flex;
+    align-items: center;
+    gap: 4vw;
+    list-style: none;
+}
+
+.nav-links-container a {
+    font-size: 1.171vw;
+    font-weight: 500;
+    text-decoration: none;
+    text-transform: capitalize;
+    color: #000000;
+}
+
+.nav-links-container i {
+    font-size: 1.5vw;
+    font-weight: 700;
+    display: none;
+}
+
+@keyframes fade-in {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.content-container {
+    height: calc(100% - 80px);
+    width: 100%;
+    display: flex;
+    animation: fade-in 1.5s ease forwards;
+    opacity: 0;
+}
+
+.paragraph-container {
+    height: 100%;
+    width: 50%;
+    padding: 8vw 5vw;
+}
+
+.text1 {
+    font-family: "Righteous";
+    font-weight: 400;
+    font-size: 2.343vw;
+    letter-spacing: 0.8vw;
+}
+
+.text2 {
+    font-family: "Righteous";
+    font-size: 9vw;
+    font-weight: 400;
+    margin-top: 1vw;
+    margin-bottom: 1.2vw;
+}
+
+.text3 {
+    width: 120%;
+    font-size: 1.2vw;
+    font-weight: 400;
+    margin-bottom: 2vw;
+    color: #777777;
+}
+
+.f-btn {
+    font-size: 1.2vw;
+    font-weight: 600;
+    padding: 0.5vw 3vw;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff007f;
+    color: #fff;
+}
+
+.c-btn {
+    font-size: 1.2vw;
+    font-weight: 600;
+    border-radius: 5px;
+    padding: 0.35vw 3vw;
+    background-color: #ffffff;
+    color: #ff007f;
+    border: #ff007f 2px solid;
+    margin-left: 3vw;
+}
+
+@keyframes move-up-down {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+.background-image-container {
+    height: 100%;
+    width: 50%;
+    margin-top: 2vw;
+    position: relative;
+    animation: move-up-down 2s ease-in-out 1 alternate;
+}
+
+.background-image-container img {
+    height: 85%;
+    width: 100%;
+    padding-right: 2vw;
+}
+
+@media screen and (max-width: 767px) {
+    .navbar-container {
+        width: 100%;
+        padding: 0 5vw;
+    }
+
+    .logo-container {
+        gap: 2vw;
+    }
+
+    .logo-image {
+        height: 8vw;
+        width: 8vw;
+    }
+
+    .logo-text {
+        font-size: 8vw;
+    }
+
+    .nav-links-container a {
+        display: none;
+    }
+
+    .nav-links-container i {
+        font-size: 6.8vw;
+        display: block;
+    }
+
+    .content-container {
+        height: calc(100% - 70px);
+        width: 100%;
+        flex-direction: column-reverse;
+    }
+
+    .paragraph-container {
+        height: 100%;
+        width: 100%;
+        text-align: center;
+    }
+
+    .text1 {
+        font-size: 5vw;
+        letter-spacing: 1.5vw;
+    }
+
+    .text2 {
+        font-size: 15vw;
+        margin-top: 0vw;
+        margin-bottom: 1.5vw;
+    }
+
+    .text3 {
+        width: 100%;
+        font-size: 3vw;
+        margin-bottom: 6vw;
+    }
+
+    .f-btn {
+        font-size: 5vw;
+        padding: 2vw 6vw;
+        border: none;
+        border-radius: 8px;
+        background-color: #ff007f;
+        color: #fff;
+    }
+
+    .c-btn {
+        font-size: 5vw;
+        padding: 1.7vw 6vw;
+        border-radius: 8px;
+        background-color: #ffffff;
+        color: #ff007f;
+        border: #ff007f 2px solid;
+        margin-left: 10vw;
+    }
+
+    .background-image-container {
+        height: 50%;
+        width: 100%;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    .background-image-container img {
+        height: 100%;
+        width: 100%;
+    }
+}
